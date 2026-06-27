@@ -1,0 +1,45 @@
+.wrap {
+  margin-bottom: 28px;
+}
+
+.bar {
+  display: flex;
+  height: 8px;
+  border-radius: 99px;
+  overflow: hidden;
+  background: var(--surface2);
+  gap: 2px;
+  margin-bottom: 12px;
+}
+
+.segment {
+  border-radius: 99px;
+  transition: opacity 0.15s;
+  min-width: 4px;
+}
+
+.segment:hover { opacity: 0.75; }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.langName { color: var(--text-muted); }
+.pct { color: var(--text-subtle); }

@@ -1,0 +1,52 @@
+:root {
+  /* Backgrounds */
+  --bg:        #080c10;
+  --bg-grid:   #0d1117;
+  --surface:   #0d1117;
+  --surface2:  #161b22;
+  --surface3:  #21262d;
+
+  /* Borders */
+  --border:        #21262d;
+  --border-active: #30363d;
+
+  /* Brand accent — electric violet-blue */
+  --accent:        #818cf8;
+  --accent-bright: #a5b4fc;
+  --accent-dim:    rgba(129,140,248,0.10);
+  --accent-glow:   rgba(129,140,248,0.20);
+  --accent-glow2:  rgba(129,140,248,0.06);
+
+  /* Secondary accent — rose */
+  --rose:      #fb7185;
+  --rose-dim:  rgba(251,113,133,0.12);
+
+  /* Status */
+  --green:  #34d399;
+  --orange: #fbbf24;
+  --red:    #f87171;
+
+  /* Text */
+  --text:        #e6edf3;
+  --text-muted:  #8b949e;
+  --text-subtle: #3d444d;
+
+  /* Type */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius:    10px;
+  --radius-lg: 16px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 24px rgba(0,0,0,0.5);
+  --shadow-lg: 0 8px 48px rgba(0,0,0,0.7);
+  --glow-card: 0 0 0 1px var(--accent-dim), 0 8px 32px rgba(0,0,0,0.4);
+
+  /* Transitions */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
