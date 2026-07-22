@@ -70,12 +70,7 @@ export default function HomePage() {
 
         {/* Terminal search box */}
         <div className={styles.terminal}>
-          <div className={styles.terminalBar}>
-            <span className={styles.dot} style={{ background: '#ff5f57' }} />
-            <span className={styles.dot} style={{ background: '#febc2e' }} />
-            <span className={styles.dot} style={{ background: '#28c840' }} />
-            <span className={styles.terminalTitle}>devlookup — bash</span>
-          </div>
+          
           <div className={styles.terminalBody}>
             <div className={styles.promptLine}>
               <span className={styles.ps1}>❯</span>
@@ -83,13 +78,13 @@ export default function HomePage() {
             </div>
             <form onSubmit={handleSubmit} className={styles.form}>
               <div className={styles.inputRow}>
-                <span className={styles.arrow}>$</span>
+                <span className={styles.arrow}></span>
                 <input
                   ref={inputRef}
                   className={styles.terminalInput}
                   value={q}
                   onChange={e => { setQ(e.target.value); setError('') }}
-                  placeholder="username"
+                  placeholder="Enter username"
                   autoComplete="off"
                   spellCheck={false}
                   aria-label="Enter GitHub username"
